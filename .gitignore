@@ -1,0 +1,66 @@
+# YOLOv8 Model Files
+# Pretrained base models (auto-downloaded by YOLO)
+models/pretrained/
+
+# Trained models (regenerate by running training)
+models/traffic_signs*/
+
+# Training results and inference outputs
+results/
+runs/
+
+# Dataset (large files, can be re-downloaded)
+data/
+
+# Python Virtual Environment
+.venv/
+venv/
+env/
+ENV/
+*.egg-info/
+dist/
+build/
+
+# Python Cache
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+
+# GitHub Copilot / internal configs (not for repo)
+.github/
+
+# IDE and Editor Files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+.env
+.env.local
+
+# Jupyter Notebooks
+.ipynb_checkpoints/
+*.ipynb
+
+# MacOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# PyCharm
+*.iml
+.idea/
+
+# VS Code
+.vscode/
+
+# Logs
+*.log
+logs/
+
+# Temporary files
+*.tmp
+*.temp
